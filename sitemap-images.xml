@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://andreblosaliatti.com.br/midia/</loc>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti.jpg</image:loc>
+      <image:title>André Blos Aliatti — foto oficial</image:title>
+      <image:caption>André Blos Aliatti — retrato oficial, desenvolvedor fullstack Java e React, em frente a monitores com código</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-retrato-casa.jpg</image:loc>
+      <image:title>André Blos Aliatti — retrato em casa</image:title>
+      <image:caption>André Blos Aliatti em retrato em casa, de camisa azul-clara</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-gremio.jpg</image:loc>
+      <image:title>André Blos Aliatti — Grêmio</image:title>
+      <image:caption>André Blos Aliatti com a camisa do Grêmio e pintura tricolor no rosto</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-neon-azul.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de regata preta e fone de ouvido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-neon-verde.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de regata preta e fone de ouvido, com luz neon verde</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-basquete.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de regata de basquete azul e laranja</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-camiseta-vermelha.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de camiseta vermelha e fone de ouvido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-camiseta-azul.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de camiseta azul e fone de ouvido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-tie-dye.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de camiseta tie-dye e fone de ouvido</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-academia-luz-roxa.jpg</image:loc>
+      <image:title>André Blos Aliatti — academia</image:title>
+      <image:caption>André Blos Aliatti na academia, de regata azul e fone de ouvido, com luz roxa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-escada.jpg</image:loc>
+      <image:title>André Blos Aliatti — escada</image:title>
+      <image:caption>André Blos Aliatti em selfie na escada, com fone de ouvido no pescoço</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-casa-regata-preta.jpg</image:loc>
+      <image:title>André Blos Aliatti — em casa</image:title>
+      <image:caption>André Blos Aliatti em selfie em casa, de regata preta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-rua-confeitaria.jpg</image:loc>
+      <image:title>André Blos Aliatti — na rua</image:title>
+      <image:caption>André Blos Aliatti em selfie na rua, em frente a uma confeitaria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-praia-camiseta-tie-dye.jpg</image:loc>
+      <image:title>André Blos Aliatti — praia</image:title>
+      <image:caption>André Blos Aliatti na praia, de óculos de sol e camiseta tie-dye</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-praia-regata-rosa.jpg</image:loc>
+      <image:title>André Blos Aliatti — praia</image:title>
+      <image:caption>André Blos Aliatti na praia, de regata rosa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-praia-regata-rosa-sorrindo.jpg</image:loc>
+      <image:title>André Blos Aliatti — praia</image:title>
+      <image:caption>André Blos Aliatti na praia, de regata rosa, sorrindo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-praia-oculos-sol.jpg</image:loc>
+      <image:title>André Blos Aliatti — praia</image:title>
+      <image:caption>André Blos Aliatti na praia, de óculos de sol, sorrindo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-piscina-1.jpg</image:loc>
+      <image:title>André Blos Aliatti — piscina</image:title>
+      <image:caption>André Blos Aliatti na piscina, com folhagem e flores ao fundo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-piscina-2.jpg</image:loc>
+      <image:title>André Blos Aliatti — piscina</image:title>
+      <image:caption>André Blos Aliatti na piscina, sorrindo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://andreblosaliatti.com.br/assets/img/midia/andre-blos-aliatti-caricatura-ilustracao.jpg</image:loc>
+      <image:title>André Blos Aliatti — ilustração (caricatura)</image:title>
+      <image:caption>Ilustração (caricatura) de André Blos Aliatti, desenvolvedor, com robô, Cristo Redentor e código ao fundo</image:caption>
+    </image:image>
+  </url>
+</urlset>
