@@ -1,16 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://andreblosaliatti.dev/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/quem-e-andre-blos-aliatti/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/andre-blos-aliatti-desenvolvedor-backend-java/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/projetos-andre-blos-aliatti/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/jornada-recomecar-ti-depois-dos-40/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/medicflow/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/o-que-estou-estudando/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/blog/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/blog/recomecar-na-ti-depois-dos-40/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/blog/recomecar-na-ti-base-tecnica/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/blog/oop-modelagem-de-sistemas/</loc></url>
-  <url><loc>https://andreblosaliatti.dev/contato/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/quem-e-andre-blos-aliatti/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/andre-blos-aliatti-desenvolvedor-backend-java/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/projetos-andre-blos-aliatti/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/jornada-recomecar-ti-depois-dos-40/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/medicflow/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/o-que-estou-estudando/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/sobre/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/curriculo/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/projetos/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/contato/</loc></url>
   <url><loc>https://andreblosaliatti.com.br/midia/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/comecar-programacao-depois-dos-40/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/deploy-primeira-versao-medicflow/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/oop-modelagem-de-sistemas/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/recomecar-na-ti-base-tecnica/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/recomecar-na-ti-depois-dos-40/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/webhook-idempotente-asaas-cobri/</loc></url>
+  <url><loc>https://andreblosaliatti.com.br/blog/v3-app-saude-fila-unica-agenda-reconciliada/</loc></url>
 </urlset>
